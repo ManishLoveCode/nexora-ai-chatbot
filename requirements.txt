@@ -22,3 +22,6 @@ scikit-learn
 
 # streamlit for UI
 streamlit
+
+# pydantic
+pydantic

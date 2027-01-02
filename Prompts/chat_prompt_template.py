@@ -1,0 +1,14 @@
+from langchain_core.prompts import ChatPromptTemplate
+from langchain_core.messages import SystemMessage, HumanMessage
+
+chat_template = ChatPromptTemplate([
+    ('system', 'You are a helpul {domain} expert'),
+    ('human', 'Explain in simple term {topic}')
+])
+
+prompt = chat_template.invoke({
+    'domain':'AI',
+    'topic':'langGraph'
+})
+
+print(prompt)
